@@ -1,0 +1,10 @@
+{
+  "scripts": {
+    "plugin-dev": {
+      "command": "paseo plugin disable better-paseo && paseo plugin enable better-paseo-dev && paseo plugin reload better-paseo-dev"
+    },
+    "plugin-release": {
+      "command": "paseo plugin disable better-paseo-dev && paseo plugin enable better-paseo && paseo plugin reload better-paseo"
+    }
+  }
+}
