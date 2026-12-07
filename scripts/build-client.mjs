@@ -478,7 +478,7 @@ const kb = (text) => `${(Buffer.byteLength(text) / 1024).toFixed(0)} KB`;
  * the repository is in this list or in `INSTALL_KEEP`; a unit test holds it.
  */
 export const INSTALL_PRUNE = [
-  ".github", "client", "docs", "index.client.tsx", "licenses", "node_modules", "package-lock.json",
+  ".github", "client", "docs", "index.client.tsx", "licenses", "node_modules", "package-lock.json", "paseo.json",
   "scripts", "test", "tools", "vitest.config.ts", "vitest.integration.config.ts", "vitest.markdown.config.ts",
 ];
 
